@@ -1,0 +1,3 @@
+This is my thesis in my studies of Master of Interdisciplinary neuroscience. This was done as a research project in the lab of Johannes Letzkus in the Max-Planck-institute-for brain research in Frankfurt.
+
+Read the thesis text for more information on how it works and what it needs if you want to do the same. I am more than happy to help if you want to run the same thing in your lab. Just write me an email.
